@@ -52,7 +52,7 @@ public int FizetendoOsszeg()
             {
                 szunet = "Kávészünet nélkül";
             }
-            return $"{CegNev}. ({TeremTipus}): {BereltOrak} óra, {ResztvevokSzama} fő [{szunet}] - Fizetendő: {FizetendoOsszeg()} Ft";
+            return $"{CegNev} ({TeremTipus}): {BereltOrak} óra, {ResztvevokSzama} fő [{szunet}] - Fizetendő: {FizetendoOsszeg()} Ft";
         }
 
     }
